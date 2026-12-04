@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@custom-variant devanagari (&:where(:lang(mr), :lang(hi)));
+
+@theme {
+  --color-brand-50: #eef7f1;
+  --color-brand-100: #dfefe4;
+  --color-brand-200: #c8e1d1;
+  --color-brand-300: #9acbb2;
+  --color-brand-400: #6eae90;
+  --color-brand-500: #2e8265;
+  --color-brand-600: #195844;
+  --color-brand-700: #154b39;
+  --color-brand-800: #123e30;
+  --color-brand-900: #103528;
+  --color-brand-950: #0b261c;
+  --color-slate-50: #f6f9f6;
+  --color-slate-100: #edf3ef;
+  --color-slate-200: #dce6df;
+  --color-slate-300: #c5d1ca;
+  --color-slate-400: #7e9487;
+  --color-slate-500: #526a5d;
+  --color-slate-600: #455c50;
+  --color-slate-700: #33493e;
+  --color-slate-800: #243a30;
+  --color-slate-900: #1c3027;
+  --color-slate-950: #15271f;
+}
