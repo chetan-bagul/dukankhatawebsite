@@ -1,31 +1,51 @@
-import { useEffect, useMemo, useState } from "react";
-import { languageStorageKey, languages, LocaleContext, localize } from "./locale";
+// Keep the selected language available across public and signed-in pages.
 
-function readLanguage() {
-  try {
-    const saved = localStorage.getItem(languageStorageKey);
-    return languages.some(({ id }) => id === saved) ? saved : "en";
-  } catch {
-    return "en";
-  }
-}
+import { useState, useEffect, useMemo } from "react";
 
-export default function LocaleProvider({ children }) {
-  const [language, setLanguage] = useState(readLanguage);
-  const value = useMemo(() => ({ ...localize(language), language, setLanguage }), [language]);
+import { LocaleContext } from "./locale";
+
+import { messages } from "./messages";
+
+const STORAGE_KEY = "dukankhata.language";
+
+const supportedLanguages = ["en", "hi", "mr"];
+
+const LocaleProvider = ({ children }) => {
+  const [language, setLanguage] = useState(() => {
+    try {
+      const savedLanguage = localStorage.getItem(STORAGE_KEY);
+
+      return supportedLanguages.includes(savedLanguage) ? savedLanguage : "en";
+    } catch {
+      return "en";
+    }
+  });
 
   useEffect(() => {
     document.documentElement.lang = language;
-    document.querySelector('meta[name="description"]')?.setAttribute(
-      "content",
-      value.t("Dukankhata helps you record daily sales, track customer credit, log expenses, and review your shop’s accounts."),
-    );
+
     try {
-      localStorage.setItem(languageStorageKey, language);
+      localStorage.setItem(STORAGE_KEY, language);
     } catch {
-      // The language still works for this session when storage is unavailable.
+      // Language selection still works
+      // if browser storage is unavailable.
     }
-  }, [language, value]);
+  }, [language]);
+
+  const value = useMemo(
+    () => ({
+      language,
+
+      setLanguage,
+
+      t: (key) => {
+        return messages[language]?.[key] ?? messages.en[key] ?? key;
+      },
+    }),
+    [language],
+  );
 
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
-}
+};
+
+export default LocaleProvider;

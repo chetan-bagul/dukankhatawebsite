@@ -1,3 +1,5 @@
+// Let a component read the current account without passing it through every parent.
+
 import { createContext, useContext } from "react";
 
 export const SessionContext = createContext(null);
