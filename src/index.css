@@ -1,28 +1,184 @@
 @import "tailwindcss";
 
+/* Hindi and Marathi typography support */
+
 @custom-variant devanagari (&:where(:lang(mr), :lang(hi)));
 
 @theme {
-  --color-brand-50: #eef7f1;
-  --color-brand-100: #dfefe4;
-  --color-brand-200: #c8e1d1;
-  --color-brand-300: #9acbb2;
-  --color-brand-400: #6eae90;
-  --color-brand-500: #2e8265;
-  --color-brand-600: #195844;
-  --color-brand-700: #154b39;
-  --color-brand-800: #123e30;
-  --color-brand-900: #103528;
-  --color-brand-950: #0b261c;
-  --color-slate-50: #f6f9f6;
-  --color-slate-100: #edf3ef;
-  --color-slate-200: #dce6df;
-  --color-slate-300: #c5d1ca;
-  --color-slate-400: #7e9487;
-  --color-slate-500: #526a5d;
-  --color-slate-600: #455c50;
-  --color-slate-700: #33493e;
-  --color-slate-800: #243a30;
-  --color-slate-900: #1c3027;
-  --color-slate-950: #15271f;
+  /* 01. PRIMARY BRAND — ROYAL BLUE */
+
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1d4ed8;
+  --color-brand-700: #1e40af;
+  --color-brand-800: #1e3a8a;
+  --color-brand-900: #172554;
+  --color-brand-950: #0f172a;
+
+  /* 02. ACCENT — GOLDEN YELLOW */
+
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fef3c7;
+  --color-accent-200: #fde68a;
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #fbbf24;
+  --color-accent-500: #f5b82e;
+  --color-accent-600: #e5a517;
+  --color-accent-700: #b7791f;
+
+  /* 03. SUCCESS — GREEN */
+
+  --color-success-50: #f0fdf4;
+  --color-success-100: #dcfce7;
+  --color-success-200: #bbf7d0;
+  --color-success-300: #86efac;
+  --color-success-400: #4ade80;
+  --color-success-500: #22c55e;
+  --color-success-600: #16a34a;
+  --color-success-700: #15803d;
+  --color-success-800: #166534;
+  --color-success-900: #14532d;
+
+  /* 04. DANGER — RED */
+
+  --color-danger-50: #fef2f2;
+  --color-danger-100: #fee2e2;
+  --color-danger-200: #fecaca;
+  --color-danger-300: #fca5a5;
+  --color-danger-400: #f87171;
+  --color-danger-500: #ef4444;
+  --color-danger-600: #dc2626;
+  --color-danger-700: #b91c1c;
+  --color-danger-800: #991b1b;
+  --color-danger-900: #7f1d1d;
+
+  /* 05. WARNING — AMBER */
+
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+  --color-warning-700: #b45309;
+  --color-warning-800: #92400e;
+
+  /* 06. NEUTRAL — SLATE */
+
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+
+  /* 07. APPLICATION COLOURS */
+
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-heading: #0f172a;
+  --color-muted: #475569;
+
+  /* 08. TYPOGRAPHY */
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", "Noto Sans Devanagari", sans-serif;
+
+  /* 09. BORDER RADIUS */
+
+  --radius-button: 10px;
+  --radius-input: 10px;
+  --radius-card: 16px;
+  --radius-dialog: 20px;
+
+  /* 10. SHADOWS */
+
+  --shadow-card: 0 2px 8px rgb(15 23 42 / 0.05);
+
+  --shadow-dropdown: 0 8px 24px rgb(15 23 42 / 0.1);
+
+  --shadow-dialog: 0 20px 50px rgb(15 23 42 / 0.15);
+
+  /* 11. ANIMATIONS */
+
+  --animate-page-enter: page-enter 220ms ease-out;
+
+  --animate-fade-in: fade-in 200ms ease-out;
+
+  --animate-dialog-enter: dialog-enter 200ms ease-out;
+
+  @keyframes page-enter {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes dialog-enter {
+    from {
+      opacity: 0;
+      transform: scale(0.97);
+    }
+
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  --animate-request-progress: request-progress 1.35s ease-in-out infinite;
+
+  @keyframes request-progress {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(250%); }
+  }
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+
+    to {
+      background-position: -200% 0;
+    }
+  }
+}
+
+/* Paper size belongs to the printer. Components use Tailwind print: utilities. */
+@media print {
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+}
+
+/* Native modal dialogs own their scroll area while open. Restore document
+   scrolling automatically when the last modal closes. */
+@layer base {
+  html:has(dialog:modal) {
+    @apply overflow-hidden;
+  }
 }

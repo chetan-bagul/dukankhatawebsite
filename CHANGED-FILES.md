@@ -1,0 +1,56 @@
+# Updated frontend paths
+
+All paths below are relative to the inner lession1 folder. Source baseline: Dukankhata-Global-Feedback-Frontend.zip.
+
+| Status | File |
+| --- | --- |
+| Updated | `.env.example` |
+| Added | `.env.production` |
+| Added | `.github/workflows/frontend-checks.yml` |
+| Added | `.gitignore` |
+| Added | `.nvmrc` |
+| Added | `DEPLOYMENT-GUIDE.md` |
+| Updated | `README.md` |
+| Updated | `index.html` |
+| Updated | `package.json` |
+| Added | `public/favicon.svg` |
+| Added | `public/robots.txt` |
+| Updated | `src/App.jsx` |
+| Updated | `src/components/landing/LandingSections.jsx` |
+| Added | `src/components/layout/RouteMetadata.jsx` |
+| Updated | `src/context/SessionProvider.jsx` |
+| Updated | `src/features/account/api/authService.js` |
+| Updated | `src/features/account/api/userService.js` |
+| Added | `src/i18n/policyMessages.js` |
+| Added | `src/lib/apiResponse.js` |
+| Updated | `src/lib/axiosInstance.js` |
+| Added | `src/lib/sessionSync.js` |
+| Updated | `src/pages/auth/AccountAccess.jsx` |
+| Added | `src/pages/public/PolicyPage.jsx` |
+| Updated | `src/routes/AppRoutes.jsx` |
+| Added | `src/workspace/components/PendingReview.jsx` |
+| Updated | `src/workspace/components/layout/WorkspaceLayout.jsx` |
+| Updated | `src/workspace/context/WorkspaceProvider.jsx` |
+| Updated | `src/workspace/features/credit-customers/CustomerForm.jsx` |
+| Updated | `src/workspace/features/dashboard/Adjustments.jsx` |
+| Updated | `src/workspace/features/dashboard/overviewRow.js` |
+| Updated | `src/workspace/features/inventory/StockEditor.jsx` |
+| Updated | `src/workspace/features/inventory/inventorySearch.js` |
+| Updated | `src/workspace/features/production/productionModel.js` |
+| Updated | `src/workspace/features/purchases/PurchaseDetails.jsx` |
+| Updated | `src/workspace/features/purchases/PurchaseForm.jsx` |
+| Updated | `src/workspace/features/purchases/purchaseModel.js` |
+| Updated | `src/workspace/features/purchases/purchaseQueries.js` |
+| Updated | `src/workspace/i18n/locale.js` |
+| Updated | `src/workspace/i18n/messages.js` |
+| Added | `src/workspace/lib/transactionSafety.js` |
+| Updated | `src/workspace/pages/CreditCustomers.jsx` |
+| Updated | `src/workspace/pages/Dashboard.jsx` |
+| Updated | `src/workspace/pages/DayEntry.jsx` |
+| Updated | `src/workspace/pages/OperationsPage.jsx` |
+| Updated | `src/workspace/pages/Profile.jsx` |
+| Updated | `src/workspace/pages/PurchasePage.jsx` |
+| Added | `tests/browser-smoke.py` |
+| Added | `tests/deployment.test.js` |
+| Updated | `tests/shop.test.js` |
+| Added | `CHANGED-FILES.md` |

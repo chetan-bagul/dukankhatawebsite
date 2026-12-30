@@ -1,14 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="motion-safe:scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Dukankhata helps you record daily sales, track customer credit, log expenses, and review your shop’s accounts." />
-    <title>Dukankhata</title>
+
+    <meta
+      name="description"
+      content="Manage daily sales, customer credit, inventory and expenses with DukaanKhata."
+    />
+
+    <meta name="theme-color" content="#2563EB" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dukan Khata | Smart Shop Management" />
+    <meta property="og:description" content="Organize daily sales, customer credit, stock and expenses in one place." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>DukaanKhata | Smart Shop Management</title>
   </head>
-  <body>
-    <div id="root"></div>
+
+  <!-- Shared text, keyboard and motion preferences apply to both public and signed-in pages. -->
+  <body
+    class="m-0 min-h-dvh bg-background font-sans text-base leading-normal text-heading antialiased selection:bg-brand-200 selection:text-brand-950 [&_button:enabled]:cursor-pointer motion-reduce:[&_*]:animate-none! motion-reduce:[&_*]:transition-none! motion-reduce:[&_*::before]:animate-none! motion-reduce:[&_*::after]:animate-none! print:has-[.finance]:[&_:is(aside,nav,button)]:hidden! print:has-[.finance]:[&_:is(main,section,div)]:h-auto! print:has-[.finance]:[&_:is(main,section,div)]:max-h-none! print:has-[.finance]:[&_:is(main,section,div)]:overflow-visible!"
+  >
+    <div id="root" class="min-h-dvh"></div>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

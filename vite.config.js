@@ -1,12 +1,18 @@
-import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
-import { defineConfig } from 'vite'
+import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
+import { defineConfig } from "vite";
 
-// https://vite.dev/config/
+// Vite serves React on 5174 and forwards local API calls to Spring Boot on 8080.
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
+  plugins: [react(), tailwindcss()],
+  server: {
+    port: 5174,
+    strictPort: true,
+    proxy: {
+      "/api": {
+        target: "https://api.dukankhata.in",
+        changeOrigin: true,
+      },
+    },
   },
-  plugins: [react(),tailwindcss()],
-})
+});

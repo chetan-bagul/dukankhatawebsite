@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /dashboard
+Disallow: /day-entry
+Disallow: /credit-customers
+Disallow: /inventory
+Disallow: /items
+Disallow: /recipes
+Disallow: /expenses
+Disallow: /profile
+Disallow: /production
+Disallow: /purchases
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /api/

@@ -1,5 +1,16 @@
+// Build sign-in links that can return the user to a workspace destination.
+
 const workspacePaths = new Set([
-  "/dashboard", "/day-entry", "/credit-customers", "/expenses", "/items", "/profile",
+  "/dashboard",
+  "/day-entry",
+  "/credit-customers",
+  "/expenses",
+  "/purchases",
+  "/production",
+  "/items",
+  "/inventory",
+  "/profile",
+  "/recipes",
 ]);
 
 export function workspaceDestination(search) {
